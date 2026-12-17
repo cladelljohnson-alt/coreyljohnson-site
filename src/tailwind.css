@@ -45,3 +45,82 @@
     border: 0;
   }
 }
+
+/* We Can't Be Friends playlist. Same Golden Hour pills on every page. */
+.playlist-block { margin-top: 1.15rem; }
+.playlist-banner {
+  background: #120b06;
+  border-bottom: 1px solid rgba(201, 150, 63, 0.25);
+  padding: .9rem 0;
+}
+.playlist-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem 1.15rem;
+}
+.playlist-label {
+  margin: 0 0 .65rem;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gold, #c9963f);
+  line-height: 1.2;
+}
+.playlist-banner .playlist-label { margin: 0; }
+.playlist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.playlist-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .7rem 1.15rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold, #c9963f);
+  background: transparent;
+  color: var(--gold, #c9963f);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 1.1;
+  text-align: center;
+  transition: background .2s, color .2s, transform .15s;
+}
+.playlist-btn:hover {
+  background: #f6ecdb;
+  color: #1a100b;
+  transform: translateY(-2px);
+}
+.playlist-btn:focus-visible {
+  outline: 2px solid var(--gold-lt, #e8b96a);
+  outline-offset: 2px;
+}
+.book-item .playlist-actions { flex-direction: column; align-items: stretch; }
+.book-item .playlist-btn { width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  .playlist-btn { transition: none; }
+  .playlist-btn:hover { transform: none; }
+}
+@media (max-width: 800px) {
+  .romance-card .playlist-block { width: 100%; }
+  .romance-card .playlist-actions { justify-content: center; }
+}
+@media (max-width: 700px) {
+  .playlist-banner-inner { flex-direction: column; align-items: stretch; }
+  .playlist-banner .playlist-label { text-align: center; }
+  .playlist-banner .playlist-actions { flex-direction: column; }
+  .playlist-banner .playlist-btn { width: 100%; }
+  .signup-offer .playlist-actions { justify-content: center; }
+  .chap .playlist-actions { flex-direction: column; align-items: stretch; }
+  .chap .playlist-btn { width: 100%; }
+}
