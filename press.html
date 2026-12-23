@@ -4,6 +4,7 @@
   <link rel="canonical" href="https://coreyljohnson.com/press">
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
@@ -15,13 +16,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:       #c9963f;
-      --gold-lt:    #e8b96a;
-      --gold-border: rgba(201,150,63,0.25);
-      --page:       #1a100b;
-      --card:       #2b2118;
-      --ink:        #f6ecdb;
-      --muted:      #c4a484;
+      --gold:       #D9C5B2;
+      --gold-lt:    #EBD9C4;
+      --gold-border: rgba(247,241,232,0.16);
+      --page:       #0D1526;
+      --card:       #17223B;
+      --ink:        #F7F1E8;
+      --muted:      #C2C8D6;
+    
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -46,7 +56,7 @@
 
     /* ── SHARED NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--gold-border);
     }
@@ -70,7 +80,7 @@
     .nav-link.active { color: var(--gold); }
     .nav-amazon {
       color: var(--gold);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(138,36,59,.75);
       padding: .35rem .9rem;
       border-radius: 999px;
       font-size: .875rem;
@@ -79,11 +89,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -94,7 +105,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -157,7 +168,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -176,7 +187,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
 
     /* ── MOBILE NAV TOGGLE ── */
     .mobile-toggle {
@@ -192,7 +203,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--gold-border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -204,7 +215,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -230,7 +241,7 @@
       margin-bottom: .75rem;
     }
     .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1; }
-    .gold-rule { width: 3rem; height: 2px; background: var(--gold); margin: 1.25rem auto 0; }
+    .gold-rule { width: 3rem; height: 2px; background: var(--wine-line); margin: 1.25rem auto 0; }
     .page-hero p { color: var(--muted); max-width: 36rem; margin: 1rem auto 0; font-size: 1rem; line-height: 1.7; }
 
     /* ── CARD ── */
@@ -267,8 +278,9 @@
       width: 100%;
       padding: .8rem 2rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .85rem;
@@ -280,7 +292,7 @@
       cursor: pointer;
       transition: background .2s, transform .15s;
     }
-    .btn-gold:hover { background: #fffdf7; transform: translateY(-2px); }
+    .btn-gold:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-2px); }
 
     /* ── NEWSLETTER PILL INPUT ROW ── */
     .newsletter-form-row {
@@ -293,19 +305,20 @@
       padding: .75rem 1rem;
       border-radius: 999px;
       border: 1px solid var(--gold-border);
-      background: rgba(255,255,255,.05);
+      background: rgba(13,21,38,.55);
       color: var(--ink);
       font-size: .9rem;
       outline: none;
       transition: border-color .2s;
     }
     .newsletter-input::placeholder { color: var(--muted); }
-    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-input:focus { border-color: rgba(247,241,232,.28); }
     .newsletter-btn {
       padding: .75rem 1.5rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-weight: 700;
       font-size: .85rem;
       letter-spacing: .06em;
@@ -315,7 +328,7 @@
       transition: background .2s, transform .15s;
       white-space: nowrap;
     }
-    .newsletter-btn:hover { background: #fffdf7; transform: translateY(-1px); }
+    .newsletter-btn:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-1px); }
 
     /* ── SOCIAL STRIP ── */
     .social-strip {
@@ -341,7 +354,7 @@
       margin: .35rem;
     }
     .social-link { min-height: 44px; }
-    .social-link:hover { background: var(--gold); color: #1a100b; border-color: var(--gold); }
+    .social-link:hover { background: #5C1122; color: #F7F1E8; box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45); border-color: var(--gold); }
 
     /* ── FOOTER ── */
     .site-footer {
@@ -350,7 +363,7 @@
       text-align: center;
       color: var(--muted);
       font-size: .8rem;
-      background: #120b06;
+      background: #080D19;
       margin-top: 5rem;
     }
     .site-footer a { color: var(--gold); text-decoration: none; transition: color .2s; }
@@ -369,7 +382,8 @@
   <meta name="twitter:title" content="Contact Corey L. Johnson" />
   <meta name="twitter:description" content="Reach out to Corey L. Johnson about books, book clubs, or events, or join his list for chapter 1 of We Can't Be Friends free." />
   <meta name="twitter:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- ── NAV ── -->
@@ -485,7 +499,7 @@
       <p>Corey L. Johnson knows exactly how rare his lane is. The numbers on Black male romance authors are thin, and he occupies that space entirely on purpose.</p>
       <p>From his home in Murfreesboro, Tennessee, Corey writes contemporary romance and Christian fiction that strips away the fairy-tale filters to look at how real people navigate life and modern love in today&rsquo;s landscape. His stories center Black women and the men pursuing them, trading idealized perfection for sharp, witty, and deeply honest character studies. He is not interested in sanitized drama, just the authentic, messy, and sometimes funny choices that shape a life.</p>
       <p>His debut novel, <em>The Grass Is Always Greener</em>, dug into family, faith, and second chances in the American South. Since then he&rsquo;s moved into romance, and every story stays anchored by the emotional truth at the center of it.</p>
-      <p><em>Into You</em>, a slow-burn enemies-to-lovers romance, is the first book in his R&amp;B Mixtape Series. Book 2, <em>We Can&rsquo;t Be Friends</em>, is coming soon. He is also the author of <em>The Seeds We Sow</em>, the second book in the Rooted in Grace series.</p>
+      <p><em>Into You</em>, a slow-burn enemies-to-lovers romance, is the first book in his R&amp;B Mixtape Series. Book 2, <em>We Can&rsquo;t Be Friends</em>, is available now on Amazon and Kindle+. He is also the author of <em>The Seeds We Sow</em>, the second book in the Rooted in Grace series.</p>
     </section>
 
     <!-- BOOKS -->
@@ -560,10 +574,13 @@
         <img src="we-cant-be-friends-2026-600.jpg" alt="Cover of We Can't Be Friends by Corey L. Johnson" width="600" height="900" loading="lazy" />
         <div>
           <h3>We Can&rsquo;t Be Friends</h3>
-          <p class="press-series">Coming Soon &middot; R&amp;B Mixtape Series &middot; Book 2</p>
+          <p class="press-series">Slow-Burn Romance &middot; R&amp;B Mixtape Series &middot; Book 2</p>
           <p>Imani&rsquo;s family creamery is on the line. The best friend she hasn&rsquo;t talked to in ten years just moved in upstairs.</p>
+          <p>Available now on Amazon and Kindle+.</p>
           <p class="press-links">
-            <a href="/chapter-one/">Read Chapter 1 Free</a>
+            <a href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener">Kindle</a>
+            <a href="https://www.amazon.com/dp/B0HTKL143Z" target="_blank" rel="noopener">Paperback</a>
+            <a href="/chapter-one/">Chapter 1 Free</a>
           </p>
         </div>
       </article>
@@ -579,7 +596,7 @@
         <li>Darius is a single father to five-year-old Amara, and you&rsquo;ve said you enjoyed writing a man who loves being a father but has some things to figure out when it comes to romance. What did you want readers to see in him?</li>
         <li>What have readers shared with you about reading Black love written by a man, and has any of that surprised you?</li>
         <li>Before <em>Into You</em>, you wrote faith-based drama, including <em>The Grass Is Always Greener</em> and its sequel, <em>The Seeds We Sow</em>. How did that work shape the way you write romance?</li>
-        <li><em>Into You</em> is the first book in your R&amp;B Mixtape Series, with <em>We Can&rsquo;t Be Friends</em> coming soon. How do the books speak to each other, and what can readers expect next?</li>
+        <li><em>Into You</em> is the first book in your R&amp;B Mixtape Series, and <em>We Can&rsquo;t Be Friends</em> is the second. How do the books speak to each other, and what can readers expect next?</li>
         <li>Your stories are set around Nashville and Murfreesboro, and <em>The Seeds We Sow</em> moves to Memphis. What does writing the South mean to you?</li>
         <li>You write both slow-burn romance and faith-and-family drama. What do you want a first-time reader to know about the range of your work?</li>
         <li>What kinds of conversations do you hope book clubs, bloggers, and podcast listeners will have after reading <em>Into You</em> or the Rooted in Grace books?</li>

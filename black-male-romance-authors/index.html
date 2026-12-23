@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
@@ -20,13 +21,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:        #c9963f;
-      --gold-lt:     #e8b96a;
-      --gold-border: rgba(201,150,63,0.25);
-      --page:        #1a100b;
-      --card:        #2b2118;
-      --ink:         #f6ecdb;
-      --muted:       #c4a484;
+      --gold:        #D9C5B2;
+      --gold-lt:     #EBD9C4;
+      --gold-border: rgba(247,241,232,0.16);
+      --page:        #0D1526;
+      --card:        #17223B;
+      --ink:         #F7F1E8;
+      --muted:       #C2C8D6;
+    
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -51,7 +61,7 @@
 
     /* ── NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--gold-border);
     }
@@ -75,7 +85,7 @@
     .nav-link.active { color: var(--gold); }
     .nav-amazon {
       color: var(--gold);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(138,36,59,.75);
       padding: .35rem .9rem;
       border-radius: 999px;
       font-size: .875rem;
@@ -84,11 +94,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -99,7 +110,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -162,7 +173,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -181,7 +192,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
     .desktop-nav { display: flex; gap: 1.75rem; align-items: center; }
     @media (max-width: 767px) { .desktop-nav { display: none; } }
 
@@ -199,7 +210,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--gold-border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -211,7 +222,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -222,7 +233,7 @@
 
     /* ── ARTICLE HERO ── */
     .article-hero {
-      background: linear-gradient(135deg, #1a100b 0%, #2b2118 50%, #1a100b 100%);
+      background: linear-gradient(135deg, #0D1526 0%, #17223B 50%, #0D1526 100%);
       border-bottom: 1px solid var(--gold-border);
       padding: 5rem 0 4rem;
       text-align: center;
@@ -233,7 +244,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 50% 0%, rgba(246,236,219,.12) 0%, transparent 65%);
+      background: radial-gradient(ellipse at 50% 0%, rgba(247,241,232,.12) 0%, transparent 65%);
       pointer-events: none;
     }
     .article-hero-inner { position: relative; z-index: 1; }
@@ -260,7 +271,7 @@
       color: var(--muted);
       letter-spacing: .04em;
     }
-    .gold-rule { width: 3rem; height: 2px; background: var(--gold); margin: 1.5rem auto; }
+    .gold-rule { width: 3rem; height: 2px; background: var(--wine-line); margin: 1.5rem auto; }
 
     /* ── ARTICLE BODY ── */
     .article-wrap {
@@ -272,7 +283,7 @@
     .article-body p {
       font-size: 1.08rem;
       line-height: 1.85;
-      color: #e9dcc3;
+      color: #C2C8D6;
       margin-bottom: 1.6rem;
     }
 
@@ -281,7 +292,7 @@
       border-left: 3px solid var(--gold);
       padding: 1.25rem 1.75rem;
       margin: 2.5rem 0;
-      background: rgba(246,236,219,.06);
+      background: rgba(247,241,232,.06);
       border-radius: 0 .5rem .5rem 0;
     }
     .pull-quote p {
@@ -312,7 +323,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 50% 0%, rgba(246,236,219,.07) 0%, transparent 70%);
+      background: radial-gradient(ellipse at 50% 0%, rgba(247,241,232,.07) 0%, transparent 70%);
       pointer-events: none;
     }
     .cta-card h3 { font-size: 1.4rem; margin-bottom: .5rem; }
@@ -322,8 +333,9 @@
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .85rem;
@@ -333,13 +345,13 @@
       transition: background .2s, transform .15s;
       margin: .35rem;
     }
-    .btn-gold:hover { background: #fffdf7; transform: translateY(-2px); }
+    .btn-gold:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-2px); }
 
     .btn-outline {
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      border: 1.5px solid var(--gold);
+      border: 1.5px solid #8A243B;
       color: var(--gold);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
@@ -350,7 +362,7 @@
       transition: background .2s, color .2s, transform .15s;
       margin: .35rem;
     }
-    .btn-outline:hover { background: #f6ecdb; color: #1a100b; transform: translateY(-2px); }
+    .btn-outline:hover { background: #F7F1E8; color: #5C1122; border-color: #F7F1E8; transform: translateY(-2px); }
 
     /* ── BACK LINK ── */
     .back-link {
@@ -376,7 +388,7 @@
       text-align: center;
       color: var(--muted);
       font-size: .8rem;
-      background: #120b06;
+      background: #080D19;
     }
     .site-footer a { color: var(--gold); text-decoration: none; transition: color .2s; }
     .site-footer a:hover { color: var(--gold-lt); }
@@ -394,7 +406,8 @@
   <meta name="twitter:title" content="Black Male Romance Authors to Read in 2026 | Corey L. Johnson" />
   <meta name="twitter:description" content="Discover Black male romance authors writing love stories about Black men and women, with recent books by Rodney J. Suggs and Lamartz Brown and a place to start with Corey L. Johnson." />
   <meta name="twitter:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- ── NAV ── -->
@@ -481,15 +494,15 @@
             </tr>
           </thead>
           <tbody>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>E. Lynn Harris</strong></td><td style="padding:.75rem .5rem;"><em>Invisible Life</em></td><td style="padding:.75rem .5rem;">The foundation. Queer Black love stories</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Eric Jerome Dickey</strong></td><td style="padding:.75rem .5rem;"><em>Friends and Lovers</em></td><td style="padding:.75rem .5rem;">Messy, funny, grown folks' romance</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Travis Hunter</strong></td><td style="padding:.75rem .5rem;"><em>The Hearts of Men</em></td><td style="padding:.75rem .5rem;">Men working out love and responsibility</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Wayne Jordan</strong></td><td style="padding:.75rem .5rem;"><em>Capture the Sunrise</em></td><td style="padding:.75rem .5rem;">Category romance with a Caribbean heart</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Frederick Smith</strong></td><td style="padding:.75rem .5rem;"><em>Right Side of the Wrong Bed</em></td><td style="padding:.75rem .5rem;">Black queer romance with a long memory</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Kosoko Jackson</strong></td><td style="padding:.75rem .5rem;"><em>I'm So (Not) Over You</em></td><td style="padding:.75rem .5rem;">Fake dating and second chances, romcom style</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Julian Winters</strong></td><td style="padding:.75rem .5rem;"><em>I Think They Love You</em></td><td style="padding:.75rem .5rem;">A joyful fake dating romcom</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Rodney J. Suggs</strong></td><td style="padding:.75rem .5rem;"><em>Love Is Blind</em></td><td style="padding:.75rem .5rem;">A trilogy about a man learning to risk love again</td></tr>
-            <tr style="border-bottom:1px solid rgba(196,164,132,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Lamartz Brown</strong></td><td style="padding:.75rem .5rem;"><em>Damaged By Necessity</em></td><td style="padding:.75rem .5rem;">Relationship drama with real history behind it</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>E. Lynn Harris</strong></td><td style="padding:.75rem .5rem;"><em>Invisible Life</em></td><td style="padding:.75rem .5rem;">The foundation. Queer Black love stories</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Eric Jerome Dickey</strong></td><td style="padding:.75rem .5rem;"><em>Friends and Lovers</em></td><td style="padding:.75rem .5rem;">Messy, funny, grown folks' romance</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Travis Hunter</strong></td><td style="padding:.75rem .5rem;"><em>The Hearts of Men</em></td><td style="padding:.75rem .5rem;">Men working out love and responsibility</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Wayne Jordan</strong></td><td style="padding:.75rem .5rem;"><em>Capture the Sunrise</em></td><td style="padding:.75rem .5rem;">Category romance with a Caribbean heart</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Frederick Smith</strong></td><td style="padding:.75rem .5rem;"><em>Right Side of the Wrong Bed</em></td><td style="padding:.75rem .5rem;">Black queer romance with a long memory</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Kosoko Jackson</strong></td><td style="padding:.75rem .5rem;"><em>I'm So (Not) Over You</em></td><td style="padding:.75rem .5rem;">Fake dating and second chances, romcom style</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Julian Winters</strong></td><td style="padding:.75rem .5rem;"><em>I Think They Love You</em></td><td style="padding:.75rem .5rem;">A joyful fake dating romcom</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Rodney J. Suggs</strong></td><td style="padding:.75rem .5rem;"><em>Love Is Blind</em></td><td style="padding:.75rem .5rem;">A trilogy about a man learning to risk love again</td></tr>
+            <tr style="border-bottom:1px solid rgba(247,241,232,.12);"><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Lamartz Brown</strong></td><td style="padding:.75rem .5rem;"><em>Damaged By Necessity</em></td><td style="padding:.75rem .5rem;">Relationship drama with real history behind it</td></tr>
             <tr><td style="padding:.75rem .5rem; color:var(--ink);"><strong>Corey L. Johnson</strong></td><td style="padding:.75rem .5rem;"><em>Into You</em></td><td style="padding:.75rem .5rem;">Slow burn enemies to lovers, indie and current</td></tr>
           </tbody>
         </table>
@@ -599,7 +612,7 @@
 
         <p>My romance is <em>Into You</em>, a slow burn and the first book in my R&B Mixtape series. Kiana plans weddings for a living. Darius ends marriages for a living; he's a divorce lawyer and a single dad who has good reason not to trust the whole idea anymore. Put those two in each other's way and neither one gets to keep the story they told themselves about love. Readers keep telling me the man's point of view is what surprised them, and that's the point. Men fall too. We just don't always fall loud.</p>
 
-        <p>If faith is part of your love story, my Rooted in Grace books, <em>The Grass Is Always Greener</em> and <em>The Seeds We Sow</em>, are Christian fiction about second chances, family secrets, and forgiveness. And chapter 1 of my next romance, <em>We Can't Be Friends</em>, is <a href="/chapter-one/">free on this site</a> if you want a low risk way to try my writing.</p>
+        <p>If faith is part of your love story, my Rooted in Grace books, <em>The Grass Is Always Greener</em> and <em>The Seeds We Sow</em>, are Christian fiction about second chances, family secrets, and forgiveness. <em>We Can't Be Friends</em> is available now on Amazon and Kindle+, and chapter 1 is <a href="/chapter-one/">free on this site</a> if you want a low risk way to try my writing.</p>
 
         <p><strong>Start here:</strong> <a href="https://a.co/d/09c5ov6m" target="_blank" rel="noopener"><em>Into You</em></a>, available now on Amazon and Kindle+.</p>
 

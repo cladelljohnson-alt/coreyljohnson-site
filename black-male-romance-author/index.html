@@ -3,24 +3,34 @@
 <head>
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
   <title>Corey L. Johnson | Black Male Romance Author</title>
-  <meta name="description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, upcoming romance, and essays on love." />
+  <meta name="description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, We Can't Be Friends, and essays on love." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:       #c9963f;
-      --gold-lt:    #e8b96a;
-      --gold-border: rgba(201,150,63,0.25);
-      --page:       #1a100b;
-      --card:       #2b2118;
-      --ink:        #f6ecdb;
-      --muted:      #c4a484;
+      --gold:       #D9C5B2;
+      --gold-lt:    #EBD9C4;
+      --gold-border: rgba(247,241,232,0.16);
+      --page:       #0D1526;
+      --card:       #17223B;
+      --ink:        #F7F1E8;
+      --muted:      #C2C8D6;
+    
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -45,7 +55,7 @@
 
     /* ── SHARED NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--gold-border);
     }
@@ -69,7 +79,7 @@
     .nav-link.active { color: var(--gold); }
     .nav-amazon {
       color: var(--gold);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(138,36,59,.75);
       padding: .35rem .9rem;
       border-radius: 999px;
       font-size: .875rem;
@@ -78,11 +88,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -93,7 +104,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -156,7 +167,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -175,7 +186,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
 
     /* ── MOBILE NAV TOGGLE ── */
     .mobile-toggle {
@@ -191,7 +202,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--gold-border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -203,7 +214,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -229,15 +240,16 @@
       margin-bottom: .75rem;
     }
     .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1; }
-    .gold-rule { width: 3rem; height: 2px; background: var(--gold); margin: 1.25rem auto 0; }
+    .gold-rule { width: 3rem; height: 2px; background: var(--wine-line); margin: 1.25rem auto 0; }
 
     /* ── BUTTONS ── */
     .btn-gold {
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .85rem;
@@ -246,7 +258,7 @@
       text-decoration: none;
       transition: background .2s, transform .15s;
     }
-    .btn-gold:hover { background: #fffdf7; transform: translateY(-2px); }
+    .btn-gold:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-2px); }
     .format-availability { color: var(--ink); margin: .75rem 0 0; }
     .format-actions { display: flex; flex-wrap: wrap; gap: .35rem .85rem; align-items: center; margin-top: 1rem; }
     .format-actions .btn-gold,
@@ -272,7 +284,7 @@
 
     /* ── NEWSLETTER STRIP ── */
     .newsletter-strip {
-      background: linear-gradient(135deg, #2b2118, #241a12);
+      background: linear-gradient(135deg, #1C2947, #17223B);
       border: 1px solid var(--gold-border);
       border-radius: .75rem;
       padding: 3rem 2rem;
@@ -286,19 +298,20 @@
       padding: .7rem 1.1rem;
       border-radius: 999px;
       border: 1px solid var(--gold-border);
-      background: rgba(255,255,255,.05);
+      background: rgba(13,21,38,.55);
       color: var(--ink);
       font-size: .9rem;
       outline: none;
       transition: border-color .2s;
     }
     .newsletter-input::placeholder { color: var(--muted); }
-    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-input:focus { border-color: rgba(247,241,232,.28); }
     .newsletter-btn {
       padding: .7rem 1.6rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-weight: 700;
       font-size: .85rem;
       letter-spacing: .06em;
@@ -308,7 +321,7 @@
       transition: background .2s, transform .15s;
       white-space: nowrap;
     }
-    .newsletter-btn:hover { background: #fffdf7; transform: translateY(-1px); }
+    .newsletter-btn:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-1px); }
 
     /* ── FOOTER ── */
     .site-footer {
@@ -317,7 +330,7 @@
       text-align: center;
       color: var(--muted);
       font-size: .8rem;
-      background: #120b06;
+      background: #080D19;
       margin-top: 5rem;
     }
     .site-footer a { color: var(--gold); text-decoration: none; transition: color .2s; }
@@ -330,13 +343,13 @@
 
 
 <style>
-.landing{max-width:1100px;margin:auto;padding:4rem 1.5rem}.landing p{line-height:1.85;color:var(--muted);margin:1rem 0}.landing h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.12;margin:1rem 0}.landing h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.25}.landing h3{font-size:1.6rem}.landing a:not(.btn-gold){color:var(--gold)}.landing .intro{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center}.portrait{width:100%;border-radius:1rem}.landing section{padding:3rem 0;border-bottom:1px solid rgba(246,236,219,.2)}.landing .intro{padding-top:0}.eyebrow{text-transform:uppercase;letter-spacing:.15em;color:var(--gold)!important;font-size:.8rem}.books-row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem}.romance-book{padding:1.5rem;background:#2b2118;border-radius:1rem}.romance-book img{height:300px;max-width:100%;object-fit:contain;margin:0 auto 1.5rem;display:block}.actions{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem}.essay-list{display:grid;gap:1rem;margin:1.5rem 0;padding-left:1.25rem}.landing a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}.signup{text-align:center}@media(max-width:700px){.landing .intro,.books-row{grid-template-columns:1fr}.portrait{max-width:320px;margin:auto}.landing{padding-top:2rem}}
+.landing{max-width:1100px;margin:auto;padding:4rem 1.5rem}.landing p{line-height:1.85;color:var(--muted);margin:1rem 0}.landing h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.12;margin:1rem 0}.landing h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.25}.landing h3{font-size:1.6rem}.landing a:not(.btn-gold){color:var(--gold)}.landing .intro{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center}.portrait{width:100%;border-radius:1rem}.landing section{padding:3rem 0;border-bottom:1px solid rgba(247,241,232,.2)}.landing .intro{padding-top:0}.eyebrow{text-transform:uppercase;letter-spacing:.15em;color:var(--gold)!important;font-size:.8rem}.books-row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem}.romance-book{padding:1.5rem;background:#17223B;border-radius:1rem}.romance-book img{height:300px;max-width:100%;object-fit:contain;margin:0 auto 1.5rem;display:block}.actions{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem}.essay-list{display:grid;gap:1rem;margin:1.5rem 0;padding-left:1.25rem}.landing a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}.signup{text-align:center}@media(max-width:700px){.landing .intro,.books-row{grid-template-columns:1fr}.portrait{max-width:320px;margin:auto}.landing{padding-top:2rem}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "@id": "https://coreyljohnson.com/black-male-romance-author/#page", "url": "https://coreyljohnson.com/black-male-romance-author/", "name": "Corey L. Johnson | Black Male Romance Author", "mainEntity": {"@type": "Person", "@id": "https://coreyljohnson.com/#author", "name": "Corey L. Johnson", "url": "https://coreyljohnson.com/about", "image": "https://coreyljohnson.com/author-800.webp", "jobTitle": "Author", "description": "Corey also writes Christian fiction, bringing the same interest in complicated relationships, family, and hard choices to the Rooted in Grace series."}}</script>
 <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Corey L. Johnson" />
   <meta property="og:title" content="Corey L. Johnson | Black Male Romance Author" />
-  <meta property="og:description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, upcoming romance, and essays on love." />
+  <meta property="og:description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, We Can't Be Friends, and essays on love." />
   <meta property="og:url" content="https://coreyljohnson.com/black-male-romance-author/" />
   <meta property="og:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -344,9 +357,10 @@
   <meta property="og:image:alt" content="Corey L. Johnson, Black romance author, with the covers of Into You and We Can't Be Friends" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Corey L. Johnson | Black Male Romance Author" />
-  <meta name="twitter:description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, upcoming romance, and essays on love." />
+  <meta name="twitter:description" content="Meet Corey L. Johnson, a Black male romance author writing funny, honest Black love stories. Explore Into You, We Can't Be Friends, and essays on love." />
   <meta name="twitter:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- ── NAV ── -->
@@ -408,7 +422,7 @@
 <section id="romance-books"><p class="eyebrow">Corey's Romance</p><h2>Explore Corey’s romance books</h2>
 <p>Each book stands on its own. No reading order required.</p><div class="books-row">
 <article class="romance-book"><img src="/book3-600.jpg" srcset="/book3-600.webp 600w, /book3-900.webp 900w" sizes="240px" alt="Cover of Into You by Corey L. Johnson" width="600" height="902" loading="lazy" decoding="async" /><p class="eyebrow">Available now · Slow burn · Enemies to lovers</p><h3>Into You</h3><p>She plans weddings. He ends marriages. When their worlds collide, the tension is electric. A slow-burn enemies-to-lovers romance that proves love doesn’t always follow the plan.</p><p class="format-availability">Available now on Amazon and Kindle+.</p><div class="format-actions"><a class="btn-gold" href="https://www.amazon.com/dp/B0GSMSW6JW" target="_blank" rel="noopener">Kindle</a></div></article>
-<article class="romance-book"><img src="/we-cant-be-friends-2026-600.jpg" srcset="/we-cant-be-friends-2026-600.webp 600w, /we-cant-be-friends-2026-900.webp 900w" sizes="240px" alt="We Can't Be Friends by Corey L. Johnson, book cover" width="600" height="900" loading="lazy" decoding="async" /><p class="eyebrow">Coming soon</p><h3>We Can’t Be Friends</h3><p>Childhood friendship. Unfinished business. Another chance at love. Coming soon. Read chapter 1 free.</p><a href="/chapter-one/">Read Chapter 1 Free</a></article></div></section>
+<article class="romance-book"><a href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener" aria-label="Kindle edition of We Can't Be Friends"><img src="/we-cant-be-friends-2026-600.jpg" srcset="/we-cant-be-friends-2026-600.webp 600w, /we-cant-be-friends-2026-900.webp 900w" sizes="240px" alt="We Can't Be Friends by Corey L. Johnson, book cover" width="600" height="900" loading="lazy" decoding="async" /></a><p class="eyebrow">Slow-Burn Romance · R&amp;B Mixtape Series</p><h3>We Can’t Be Friends</h3><p>Childhood friendship. Unfinished business. Another chance at love.</p><p class="format-availability">Available now on Amazon and Kindle+.</p><div class="format-actions"><a class="btn-gold" href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener">Kindle</a><a class="format-extra" href="https://www.amazon.com/dp/B0HTKL143Z" target="_blank" rel="noopener">Paperback</a><a class="format-extra" href="/chapter-one/">Chapter 1 Free</a></div></article></div></section>
 <section><h2>A Black man writing Black love</h2><p>For Corey, writing romance means giving Black women room to be fully realized people: funny, imperfect, ambitious, loved, and chosen. His essays explore that approach, along with the vulnerability and honest conversations that shape relationships.</p><ul class="essay-list">
 <li><a href="/blog/black-male-romance-authors.html">Black Male Romance Authors to Read in 2026</a></li>
 <li><a href="/blog/why-i-write-black-men-loving-black-women.html">Why I Write Black Men Loving Black Women</a></li>

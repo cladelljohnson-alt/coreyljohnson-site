@@ -7,14 +7,14 @@ function escapeHtml(value) {
 }
     // ── Category + visual config ──────────────────────────────────
     const categoryMap = {
-      'black-male-authors': { cat: 'Black Authors', icon: '📚', bg: 'linear-gradient(135deg,#101b2d,#253853)' },
-      'black-male-romance-authors': { cat: 'Black Romance', icon: '💛', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      'my-love-letter-to-black-women': { cat: 'Relationships', icon: '💛', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      'what-black-men-think-about-love': { cat: 'Relationships', icon: '❤️', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      'why-i-write-black-men-loving-black-women': { cat: 'Writing & Culture', icon: '❤️', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      '10-signs-your-marriage-is-running-on-secrets': { cat: 'Relationships', icon: '💍', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      '21-brutal-questions-before-i-do': { cat: 'Relationships', icon: '💬', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
-      'why-some-couples-survive-betrayal': { cat: 'Relationships', icon: '❤️', bg: 'linear-gradient(135deg,#1a0d15,#2e1a25)' },
+      'black-male-authors': { cat: 'Black Authors', icon: '📚', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      'black-male-romance-authors': { cat: 'Black Romance', icon: '💛', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      'my-love-letter-to-black-women': { cat: 'Relationships', icon: '💛', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      'what-black-men-think-about-love': { cat: 'Relationships', icon: '❤️', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      'why-i-write-black-men-loving-black-women': { cat: 'Writing & Culture', icon: '❤️', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      '10-signs-your-marriage-is-running-on-secrets': { cat: 'Relationships', icon: '💍', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      '21-brutal-questions-before-i-do': { cat: 'Relationships', icon: '💬', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
+      'why-some-couples-survive-betrayal': { cat: 'Relationships', icon: '❤️', bg: 'linear-gradient(135deg,#0D1526,#17223B)' },
     };
 
     function buildFeatured(post, meta) {
@@ -53,7 +53,7 @@ function escapeHtml(value) {
 
 
 const posts = JSON.parse(fs.readFileSync(path.join(root, 'blog/posts.json'), 'utf8'));
-const fallback = { cat: 'General', icon: '📝', bg: 'linear-gradient(135deg,#0f172a,#162033)' };
+const fallback = { cat: 'General', icon: '📝', bg: 'linear-gradient(135deg,#0D1526,#17223B)' };
 for (const post of posts) {
   if (!/^blog\/[a-z0-9-]+\.html$/.test(post.href) || !fs.existsSync(path.join(root, post.href))) {
     throw new Error(`Invalid published article: ${post.href}`);

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
@@ -15,13 +16,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:    #c9963f;
-      --gold-lt: #e8b96a;
-      --ink:     #f6ecdb;
-      --muted:   #c4a484;
-      --page:    #1a100b;
-      --card:    #2b2118;
-      --border:  rgba(201,150,63,0.18);
+      --gold:    #D9C5B2;
+      --gold-lt: #EBD9C4;
+      --ink:     #F7F1E8;
+      --muted:   #C2C8D6;
+      --page:    #0D1526;
+      --card:    #17223B;
+      --border:  rgba(247,241,232,0.16);
+    
+      --gold-border: rgba(247,241,232,0.16);
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -50,7 +61,7 @@
 
     /* ── NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -82,11 +93,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -97,7 +109,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -160,7 +172,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -179,7 +191,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
 
     /* ── PAGE HEADER ── */
     .page-hero {
@@ -214,7 +226,7 @@
     .gold-rule {
       width: 3rem;
       height: 2px;
-      background: var(--gold);
+      background: var(--wine-line);
       margin: 1.25rem auto 0;
     }
 
@@ -246,9 +258,9 @@
       color: var(--gold);
     }
     .filter-pill.active {
-      background: var(--gold);
+      background: #5C1122;
       border-color: var(--gold);
-      color: #1a100b;
+      color: #F7F1E8;
     }
 
     /* ── FEATURED CARD ── */
@@ -263,7 +275,7 @@
       transition: box-shadow .3s, transform .3s;
     }
     .featured-card:hover {
-      box-shadow: 0 20px 60px rgba(246,236,219,.12);
+      box-shadow: 0 20px 60px rgba(247,241,232,.12);
       transform: translateY(-2px);
     }
 
@@ -272,7 +284,7 @@
     }
 
     .featured-visual {
-      background: linear-gradient(135deg, #1a100b 0%, #2b2118 50%, #241a12 100%);
+      background: linear-gradient(135deg, #0D1526 0%, #17223B 50%, #1C2947 100%);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -285,7 +297,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at 30% 50%, rgba(246,236,219,.15) 0%, transparent 70%);
+      background: radial-gradient(circle at 30% 50%, rgba(247,241,232,.15) 0%, transparent 70%);
     }
 
     .featured-visual-icon {
@@ -303,8 +315,9 @@
       letter-spacing: .15em;
       text-transform: uppercase;
       font-weight: 700;
-      background: var(--gold);
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .25rem .75rem;
       border-radius: 999px;
       z-index: 2;
@@ -378,9 +391,9 @@
       text-decoration: none;
     }
     .post-card:hover {
-      box-shadow: 0 12px 40px rgba(246,236,219,.1);
+      box-shadow: 0 12px 40px rgba(247,241,232,.1);
       transform: translateY(-3px);
-      border-color: rgba(246,236,219,.4);
+      border-color: rgba(247,241,232,.4);
     }
 
     .card-visual {
@@ -470,7 +483,7 @@
 
     /* ── NEWSLETTER ── */
     .newsletter-strip {
-      background: linear-gradient(135deg, #2b2118, #241a12);
+      background: linear-gradient(135deg, #1C2947, #17223B);
       border: 1px solid var(--border);
       border-radius: .75rem;
       padding: 3rem 2rem;
@@ -499,20 +512,21 @@
       padding: .7rem 1.1rem;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: rgba(255,255,255,.05);
+      background: rgba(13,21,38,.55);
       color: var(--ink);
       font-size: .9rem;
       outline: none;
       transition: border-color .2s;
     }
     .newsletter-input::placeholder { color: var(--muted); }
-    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-input:focus { border-color: rgba(247,241,232,.28); }
 
     .newsletter-btn {
       padding: .7rem 1.6rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-weight: 700;
       font-size: .85rem;
       letter-spacing: .06em;
@@ -522,7 +536,7 @@
       transition: background .2s, transform .15s;
       white-space: nowrap;
     }
-    .newsletter-btn:hover { background: #fffdf7; transform: translateY(-1px); }
+    .newsletter-btn:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-1px); }
 
     /* ── FOOTER ── */
     footer {
@@ -553,7 +567,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -565,7 +579,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -591,7 +605,8 @@
   <meta name="twitter:title" content="Between the Lines | Corey L. Johnson, Black Romance Author" />
   <meta name="twitter:description" content="Between the Lines, essays on craft, relationships, and the stories that won't let us look away. From the desk of Corey L. Johnson." />
   <meta name="twitter:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- NAV -->
@@ -667,7 +682,7 @@
       <div id="featured-post"><!-- FEATURED:START -->
 
         <a href="/blog/black-male-authors.html" data-category="Black Authors" class="featured-card" style="text-decoration:none;">
-          <div class="featured-visual" style="background:linear-gradient(135deg,#140d07,#2b2118)">
+          <div class="featured-visual" style="background:linear-gradient(135deg,#0A1120,#17223B)">
             <span class="featured-badge">Featured</span>
             <span class="featured-visual-icon">📚</span>
           </div>
@@ -689,7 +704,7 @@
     <div id="post-grid" class="posts-grid"><!-- POSTS:START -->
 
         <a href="/blog/black-male-romance-authors.html" data-category="Black Romance" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">💛</span>
           </div>
           <div class="card-body">
@@ -704,7 +719,7 @@
         </a>
 
         <a href="/blog/my-love-letter-to-black-women.html" data-category="Relationships" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">💛</span>
           </div>
           <div class="card-body">
@@ -719,7 +734,7 @@
         </a>
 
         <a href="/blog/what-black-men-think-about-love.html" data-category="Relationships" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">❤️</span>
           </div>
           <div class="card-body">
@@ -734,7 +749,7 @@
         </a>
 
         <a href="/blog/why-i-write-black-men-loving-black-women.html" data-category="Writing & Culture" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">❤️</span>
           </div>
           <div class="card-body">
@@ -749,7 +764,7 @@
         </a>
 
         <a href="/blog/10-signs-your-marriage-is-running-on-secrets.html" data-category="Relationships" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">💍</span>
           </div>
           <div class="card-body">
@@ -764,7 +779,7 @@
         </a>
 
         <a href="/blog/21-brutal-questions-before-i-do.html" data-category="Relationships" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">💬</span>
           </div>
           <div class="card-body">
@@ -779,7 +794,7 @@
         </a>
 
         <a href="/blog/why-some-couples-survive-betrayal.html" data-category="Relationships" class="post-card">
-          <div class="card-visual" style="background:linear-gradient(135deg,#1a100b,#2b2118)">
+          <div class="card-visual" style="background:linear-gradient(135deg,#0D1526,#17223B)">
             <span style="position:relative;z-index:1;">❤️</span>
           </div>
           <div class="card-body">
@@ -814,7 +829,7 @@
             </form>
             <p class="signup-privacy">No spam. Unsubscribe anytime.</p>
             <p class="signup-ok" style="display:none;" aria-live="polite">You're in. Thanks for signing up.</p>
-            <p class="signup-err" style="display:none; color:#f0c2c2;" aria-live="polite">That didn't go through. Give it another try in a minute.</p>
+            <p class="signup-err" style="display:none; color:#EBD9C4;" aria-live="polite">That didn't go through. Give it another try in a minute.</p>
           </div>
     </div>
 

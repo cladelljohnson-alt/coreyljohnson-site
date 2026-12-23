@@ -4,24 +4,34 @@
   <link rel="canonical" href="https://coreyljohnson.com/news">
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
   <title>News | Corey L. Johnson</title>
-  <meta name="description" content="Updates from Corey L. Johnson, including We Can't Be Friends, coming soon. Read chapter 1 free." />
+  <meta name="description" content="Updates from Corey L. Johnson, including We Can't Be Friends, available now on Amazon and Kindle+. Read chapter 1 free." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:        #c9963f;
-      --gold-lt:     #e8b96a;
-      --gold-border: rgba(201,150,63,0.25);
-      --page:        #1a100b;
-      --card:        #2b2118;
-      --ink:         #f6ecdb;
-      --muted:       #c4a484;
+      --gold:        #D9C5B2;
+      --gold-lt:     #EBD9C4;
+      --gold-border: rgba(247,241,232,0.16);
+      --page:        #0D1526;
+      --card:        #17223B;
+      --ink:         #F7F1E8;
+      --muted:       #C2C8D6;
+    
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -49,7 +59,7 @@
 
     /* ── NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--gold-border);
     }
@@ -73,7 +83,7 @@
     .nav-link.active { color: var(--gold); }
     .nav-amazon {
       color: var(--gold);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(138,36,59,.75);
       padding: .35rem .9rem;
       border-radius: 999px;
       font-size: .875rem;
@@ -82,11 +92,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -97,7 +108,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -160,7 +171,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -179,7 +190,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
 
     /* ── MOBILE NAV TOGGLE ── */
     .mobile-toggle {
@@ -195,7 +206,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--gold-border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -207,7 +218,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -233,7 +244,7 @@
       margin-bottom: .75rem;
     }
     .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1; }
-    .gold-rule { width: 3rem; height: 2px; background: var(--gold); margin: 1.25rem auto 0; }
+    .gold-rule { width: 3rem; height: 2px; background: var(--wine-line); margin: 1.25rem auto 0; }
 
     /* ── NEWS UPDATE ── */
     .news-update {
@@ -260,6 +271,11 @@
       line-height: 1.15;
       margin: .2rem 0 .75rem;
     }
+    .format-actions { display: flex; flex-wrap: wrap; gap: .35rem .85rem; align-items: center; margin-top: 1rem; }
+    .format-actions .btn-gold,
+    .format-extra { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+    .format-extra { color: var(--gold); font-weight: 700; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: 0 .15rem; }
+    .format-extra:hover { color: var(--gold-lt); }
     .news-update p {
       font-size: 1rem;
       line-height: 1.7;
@@ -283,7 +299,7 @@
 
     /* ── NEWSLETTER STRIP ── */
     .newsletter-strip {
-      background: linear-gradient(135deg, #2b2118, #241a12);
+      background: linear-gradient(135deg, #1C2947, #17223B);
       border: 1px solid var(--gold-border);
       border-radius: .75rem;
       padding: 3rem 2rem;
@@ -306,19 +322,20 @@
       padding: .7rem 1.1rem;
       border-radius: 999px;
       border: 1px solid var(--gold-border);
-      background: rgba(255,255,255,.05);
+      background: rgba(13,21,38,.55);
       color: var(--ink);
       font-size: .9rem;
       outline: none;
       transition: border-color .2s;
     }
     .newsletter-input::placeholder { color: var(--muted); }
-    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-input:focus { border-color: rgba(247,241,232,.28); }
     .newsletter-btn {
       padding: .7rem 1.6rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-weight: 700;
       font-size: .85rem;
       letter-spacing: .06em;
@@ -329,7 +346,7 @@
       white-space: nowrap;
     }
     .newsletter-btn { min-height: 44px; }
-    .newsletter-btn:hover { background: #fffdf7; transform: translateY(-1px); }
+    .newsletter-btn:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-1px); }
 
     /* ── FOOTER ── */
     .site-footer {
@@ -338,7 +355,7 @@
       text-align: center;
       color: var(--muted);
       font-size: .8rem;
-      background: #120b06;
+      background: #080D19;
       margin-top: auto;
     }
     .site-footer a { color: var(--gold); text-decoration: none; transition: color .2s; }
@@ -348,8 +365,9 @@
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .85rem;
@@ -358,12 +376,12 @@
       text-decoration: none;
       transition: background .2s, transform .15s;
     }
-    .btn-gold:hover { background: #fffdf7; transform: translateY(-2px); }
+    .btn-gold:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-2px); }
   </style>
 <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Corey L. Johnson" />
   <meta property="og:title" content="News | Corey L. Johnson" />
-  <meta property="og:description" content="Updates from Corey L. Johnson, including We Can't Be Friends, coming soon. Read chapter 1 free." />
+  <meta property="og:description" content="Updates from Corey L. Johnson, including We Can't Be Friends, available now on Amazon and Kindle+. Read chapter 1 free." />
   <meta property="og:url" content="https://coreyljohnson.com/news" />
   <meta property="og:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -371,9 +389,10 @@
   <meta property="og:image:alt" content="Corey L. Johnson, Black romance author, with the covers of Into You and We Can't Be Friends" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="News | Corey L. Johnson" />
-  <meta name="twitter:description" content="Updates from Corey L. Johnson, including We Can't Be Friends, coming soon. Read chapter 1 free." />
+  <meta name="twitter:description" content="Updates from Corey L. Johnson, including We Can't Be Friends, available now on Amazon and Kindle+. Read chapter 1 free." />
   <meta name="twitter:image" content="https://coreyljohnson.com/og-default-2026.jpg" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- ── NAV ── -->
@@ -435,15 +454,21 @@
   <main class="container mx-auto px-6" style="flex: 1;">
 
     <article class="news-update">
+      <a href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener" aria-label="Kindle edition of We Can't Be Friends">
       <picture>
         <source type="image/webp" srcset="we-cant-be-friends-2026-600.webp">
         <img src="we-cant-be-friends-2026-600.jpg" alt="We Can't Be Friends by Corey L. Johnson, book cover" width="600" height="900" />
       </picture>
+      </a>
       <div>
-        <span class="overline">Coming Soon</span>
-        <h2>We Can't Be Friends is on the way</h2>
-        <p>My next romance is coming soon. Imani, Davian, a family creamery, and ten years of not talking. You can read chapter 1 right now for free.</p>
-        <a href="/chapter-one/" class="btn-gold">Read Chapter 1 Free</a>
+        <span class="overline">Slow-Burn Romance · R&amp;B Mixtape Series</span>
+        <h2>We Can't Be Friends is available now</h2>
+        <p>Imani, Davian, a family creamery, and ten years of not talking. Available now on Amazon and Kindle+.</p>
+        <div class="format-actions">
+          <a href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener" class="btn-gold">Kindle</a>
+          <a href="https://www.amazon.com/dp/B0HTKL143Z" target="_blank" rel="noopener" class="format-extra">Paperback</a>
+          <a href="/chapter-one/" class="format-extra">Chapter 1 Free</a>
+        </div>
       </div>
     </article>
     <p class="news-also">Into You is available now on <a href="https://www.amazon.com/dp/B0GSMSW6JW" target="_blank" rel="noopener">Amazon</a> and Kindle+.</p>
@@ -463,7 +488,7 @@
             </form>
             <p class="signup-privacy">No spam. Unsubscribe anytime.</p>
             <p class="signup-ok" style="display:none;" aria-live="polite">You're in. Chapter 1's on its way to your inbox. If you don't see it, check your spam or promotions folder.</p>
-            <p class="signup-err" style="display:none; color:#f0c2c2;" aria-live="polite">That didn't go through. Give it another try in a minute.</p>
+            <p class="signup-err" style="display:none; color:#EBD9C4;" aria-live="polite">That didn't go through. Give it another try in a minute.</p>
           </div>
     </div>
 
