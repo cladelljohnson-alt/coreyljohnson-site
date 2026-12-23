@@ -1,0 +1,132 @@
+/* Navy and burgundy palette, v2. Shared across the site. */
+:root {
+  --gold:        #D9C5B2;
+  --gold-lt:     #EBD9C4;
+  --gold-border: rgba(247,241,232,0.16);
+  --page:        #0D1526;
+  --card:        #17223B;
+  --card-hi:     #1C2947;
+  --ink:         #F7F1E8;
+  --muted:       #C2C8D6;
+  --wine:        #5C1122;
+  --wine-deep:   #5C1122;
+  --wine-hover:  #7B1B30;
+  --wine-line:   #8A243B;
+  --wine-edge:   rgba(176,70,94,0.45);
+  --section-alt: #0A1120;
+  --footer:      #080D19;
+  --navy:        #17223B;
+  --navy-700:    #1C2947;
+  --subtle:      #0A1120;
+  --brass:       #F7F1E8;
+  --border:      rgba(247,241,232,0.16);
+}
+
+body { background: var(--page); color: var(--muted); }
+
+.site-nav { background: rgba(13,21,38,0.90); }
+.nav-dropdown-menu, .nav-dropdown-menu-inner { background: rgba(15,24,43,.98); }
+.nav-dropdown-item:hover { background: rgba(247,241,232,.08); }
+.mobile-menu { background: rgba(13,21,38,0.97); }
+.mobile-menu a { border-bottom-color: rgba(247,241,232,0.12); }
+.nav-caret-btn { color: var(--gold); }
+.nav-link:hover, .nav-link.active { color: var(--gold); }
+
+.btn-gold, .newsletter-btn, .book-overlay-btn, .nav-cta, .spotlight-badge,
+.chap-btn, .btn-primary, .featured-badge, .filter-pill.active {
+  background: var(--wine);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--wine-edge);
+}
+.btn-gold:hover, .newsletter-btn:hover, .book-overlay-btn:hover, .nav-cta:hover,
+.chap-btn:hover, .btn-primary:hover {
+  background: var(--wine-hover);
+  color: var(--ink);
+}
+
+.btn-outline-gold, .playlist-btn, .btn-outline {
+  border-color: var(--wine-line);
+  color: var(--gold);
+}
+.btn-outline-gold:hover, .playlist-btn:hover, .btn-outline:hover {
+  background: var(--ink);
+  color: var(--wine-deep);
+  border-color: var(--ink);
+}
+.nav-amazon { border-color: rgba(138,36,59,.75); color: var(--gold); }
+.nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
+
+.gold-rule { background: var(--wine-line); }
+
+.playlist-banner { background: var(--card); border-bottom-color: var(--gold-border); }
+.playlist-label { color: var(--gold); }
+
+.hero { background: var(--page); }
+.hero-overlay {
+  background:
+    linear-gradient(180deg, rgba(13,21,38,0) 88%, rgba(13,21,38,.5) 96%, #0D1526 100%),
+    linear-gradient(90deg,
+      rgba(13,21,38,.93) 0%,
+      rgba(13,21,38,.86) 22%,
+      rgba(13,21,38,.64) 38%,
+      rgba(13,21,38,.24) 54%,
+      rgba(13,21,38,0) 70%);
+}
+.hero p { color: rgba(247,241,232,.92); }
+@media (max-width: 767px) {
+  .hero-overlay {
+    background:
+      linear-gradient(180deg, rgba(13,21,38,0) 90%, rgba(13,21,38,.5) 97%, #0D1526 100%),
+      linear-gradient(180deg,
+        rgba(13,21,38,.94) 0%,
+        rgba(13,21,38,.88) 26%,
+        rgba(13,21,38,.68) 42%,
+        rgba(13,21,38,.24) 58%,
+        rgba(13,21,38,.06) 100%);
+  }
+}
+
+.card, .blog-card, .book-item, .romance-book, .news-update, .featured-card,
+.cta-card, .contact-card, .social-strip { background: var(--card); }
+.blog-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,.45); border-color: rgba(247,241,232,.38); }
+.newsletter-strip {
+  background: linear-gradient(135deg, var(--card-hi), var(--card));
+  border-color: rgba(247,241,232,.18);
+}
+.newsletter-input, .chap-input, .form-field {
+  background: rgba(13,21,38,.55);
+  border-color: rgba(247,241,232,.28);
+  color: var(--ink);
+}
+.newsletter-input::placeholder, .chap-input::placeholder, .form-field::placeholder { color: var(--muted); }
+.signup-err, .chap-err { color: #EBD9C4; }
+.book-overlay { background: rgba(13,21,38,.82); }
+
+.faith-row, .about-block { background: var(--section-alt) !important; }
+.site-footer, footer.site-footer, body > footer { background: var(--footer); }
+.site-footer a, footer a { color: var(--gold); }
+.site-footer a:hover, footer a:hover { color: var(--gold-lt); }
+
+.overline, .eyebrow, .link-gold, .text-link, .format-extra, .read-link,
+.featured-cat, .back-link, .book-item-series, .book-item-btn, .press-label {
+  color: var(--gold);
+}
+.link-gold:hover, .text-link:hover, .format-extra:hover, .blog-card:hover .read-link,
+.back-link:hover, .book-item:hover .book-item-btn { color: var(--gold-lt); }
+
+h1, h2, h3, h4, .format-availability { color: var(--ink); }
+
+.article-hero, .featured-visual, .card-visual {
+  background: linear-gradient(135deg, #0D1526 0%, #17223B 55%, #1C2947 100%);
+}
+
+.social-link { border-color: var(--wine-line); color: var(--gold); }
+.social-link:hover { background: var(--wine); color: var(--ink); border-color: var(--wine); }
+
+.filter-pill { border-color: var(--gold-border); color: var(--muted); }
+.filter-pill:hover { border-color: var(--wine-line); color: var(--gold); }
+
+.chap-also a, .news-also a, .landing a:not(.btn-gold) { color: var(--gold); }
+.chap-also a:hover, .news-also a:hover { color: var(--gold-lt); }
+
+.pull-quote { border-left-color: var(--wine-line); background: rgba(247,241,232,.06); }

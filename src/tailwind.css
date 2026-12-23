@@ -19,16 +19,16 @@
   min-width: 44px;
   min-height: 44px;
   padding: .2rem .4rem;
-  color: #f6ecdb;
+  color: #F7F1E8;
   text-decoration: none;
   font-family: 'Barlow Condensed', sans-serif;
   font-size: .72rem;
   font-weight: 600;
   letter-spacing: .02em;
 }
-.footer-social a:hover { color: #fffdf7; }
+.footer-social a:hover { color: #EBD9C4; }
 .footer-social a:focus-visible {
-  outline: 2px solid #f6ecdb;
+  outline: 2px solid #F7F1E8;
   outline-offset: 2px;
 }
 .footer-social svg { display: block; flex: 0 0 auto; }
@@ -46,11 +46,11 @@
   }
 }
 
-/* We Can't Be Friends playlist. Same Golden Hour pills on every page. */
+/* We Can't Be Friends playlist. Navy and burgundy pills on every page. */
 .playlist-block { margin-top: 1.15rem; }
 .playlist-banner {
-  background: #120b06;
-  border-bottom: 1px solid rgba(201, 150, 63, 0.25);
+  background: #17223B;
+  border-bottom: 1px solid rgba(247, 241, 232, 0.16);
   padding: .9rem 0;
 }
 .playlist-banner-inner {
@@ -67,7 +67,7 @@
   font-weight: 700;
   letter-spacing: .16em;
   text-transform: uppercase;
-  color: var(--gold, #c9963f);
+  color: var(--gold, #D9C5B2);
   line-height: 1.2;
 }
 .playlist-banner .playlist-label { margin: 0; }
@@ -83,9 +83,9 @@
   min-height: 44px;
   padding: .7rem 1.15rem;
   border-radius: 999px;
-  border: 1.5px solid var(--gold, #c9963f);
+  border: 1.5px solid var(--wine-line, #8A243B);
   background: transparent;
-  color: var(--gold, #c9963f);
+  color: var(--gold, #D9C5B2);
   font-family: 'Barlow Condensed', sans-serif;
   font-weight: 700;
   font-size: .95rem;
@@ -97,12 +97,12 @@
   transition: background .2s, color .2s, transform .15s;
 }
 .playlist-btn:hover {
-  background: #f6ecdb;
-  color: #1a100b;
+  background: #F7F1E8;
+  color: #5C1122;
   transform: translateY(-2px);
 }
 .playlist-btn:focus-visible {
-  outline: 2px solid var(--gold-lt, #e8b96a);
+  outline: 2px solid var(--gold-lt, #EBD9C4);
   outline-offset: 2px;
 }
 .book-item .playlist-actions { flex-direction: column; align-items: stretch; }

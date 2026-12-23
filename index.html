@@ -4,6 +4,7 @@
   <link rel="canonical" href="https://coreyljohnson.com/">
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D1526" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
@@ -15,13 +16,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --gold:       #c9963f;
-      --gold-lt:    #e8b96a;
-      --gold-border: rgba(201,150,63,0.25);
-      --page:       #1a100b;
-      --card:       #2b2118;
-      --ink:        #f6ecdb;
-      --muted:      #c4a484;
+      --gold:       #D9C5B2;
+      --gold-lt:    #EBD9C4;
+      --gold-border: rgba(247,241,232,0.16);
+      --page:       #0D1526;
+      --card:       #17223B;
+      --ink:        #F7F1E8;
+      --muted:      #C2C8D6;
+    
+      --card-hi: #1C2947;
+      --wine: #5C1122;
+      --wine-deep: #5C1122;
+      --wine-hover: #7B1B30;
+      --wine-line: #8A243B;
+      --wine-edge: rgba(176,70,94,0.45);
+      --section-alt: #0A1120;
+      --footer: #080D19;
     }
     /* Phase 3: labels and buttons in Barlow Condensed; logo uppercase */
     .nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
@@ -46,7 +56,7 @@
 
     /* ── SHARED NAV ── */
     .site-nav {
-      background: rgba(26,16,11,0.88);
+      background: rgba(13,21,38,0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--gold-border);
     }
@@ -70,7 +80,7 @@
     .nav-link.active { color: var(--gold); }
     .nav-amazon {
       color: var(--gold);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(138,36,59,.75);
       padding: .35rem .9rem;
       border-radius: 999px;
       font-size: .875rem;
@@ -79,11 +89,12 @@
       text-transform: uppercase;
       transition: border-color .2s, color .2s;
     }
-    .nav-amazon:hover { border-color: var(--gold); color: var(--gold-lt); }
+    .nav-amazon:hover { border-color: var(--wine-line); color: var(--gold-lt); }
 
     .nav-cta {
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .35rem .85rem;
       border-radius: 999px;
       font-size: .8rem;
@@ -94,7 +105,7 @@
       white-space: nowrap;
       line-height: 1.2;
     }
-    .nav-cta:hover { background: #fffdf7; color: #1a100b; }
+    .nav-cta:hover { background: #7B1B30; color: #F7F1E8; }
     .mobile-link-cta { color: var(--gold); font-weight: 700; }
     .nav-amazon { display: inline-flex; align-items: center; gap: .35rem; }
     .nav-amazon-icon { display: none; }
@@ -157,7 +168,7 @@
     }
     .nav-dropdown-menu-inner {
       min-width: 190px;
-      background: rgba(21,13,8,.98);
+      background: rgba(13,21,38,.98);
       border: 1px solid var(--gold-border);
       border-radius: .6rem;
       padding: .4rem;
@@ -176,7 +187,7 @@
       white-space: nowrap;
       transition: background .15s, color .15s;
     }
-    .nav-dropdown-item:hover { background: rgba(246,236,219,.1); color: var(--gold-lt); }
+    .nav-dropdown-item:hover { background: rgba(247,241,232,.1); color: var(--gold-lt); }
 
     /* ── DESKTOP / MOBILE NAV TOGGLE ── */
     .desktop-nav { display: flex; gap: 1.75rem; align-items: center; }
@@ -193,7 +204,7 @@
     .mobile-menu {
       display: none;
       flex-direction: column;
-      background: rgba(26,16,11,0.97);
+      background: rgba(13,21,38,0.97);
       border-top: 1px solid var(--gold-border);
       padding: .5rem 1.5rem 1rem;
     }
@@ -205,7 +216,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       padding: .9rem .25rem;
-      border-bottom: 1px solid rgba(246,236,219,0.12);
+      border-bottom: 1px solid rgba(247,241,232,0.12);
     }
     .mobile-link:last-child { border-bottom: none; }
     .mobile-link-amazon { color: var(--gold); }
@@ -238,12 +249,14 @@
     .hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(90deg,
-        rgba(26,16,11,.94) 0%,
-        rgba(26,16,11,.88) 22%,
-        rgba(26,16,11,.68) 38%,
-        rgba(26,16,11,.28) 54%,
-        rgba(26,16,11,0) 70%);
+      background:
+        linear-gradient(180deg, rgba(13,21,38,0) 88%, rgba(13,21,38,.5) 96%, #0D1526 100%),
+        linear-gradient(90deg,
+          rgba(13,21,38,.93) 0%,
+          rgba(13,21,38,.86) 22%,
+          rgba(13,21,38,.64) 38%,
+          rgba(13,21,38,.24) 54%,
+          rgba(13,21,38,0) 70%);
     }
     .hero-content { position: relative; z-index: 1; }
     .hero-copy { max-width: min(640px, 36vw); }
@@ -252,7 +265,7 @@
       line-height: 1.12;
       color: #fff;
     }
-    .hero p { color: rgba(246,236,219,.92); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.7; }
+    .hero p { color: rgba(247,241,232,.92); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.7; }
     @media (max-width: 767px) {
       .hero {
         min-height: 88svh;
@@ -261,12 +274,14 @@
       }
       .hero-picture img { object-position: center 62%; }
       .hero-overlay {
-        background: linear-gradient(180deg,
-          rgba(26,16,11,.95) 0%,
-          rgba(26,16,11,.90) 26%,
-          rgba(26,16,11,.72) 42%,
-          rgba(26,16,11,.28) 58%,
-          rgba(26,16,11,.08) 100%);
+        background:
+          linear-gradient(180deg, rgba(13,21,38,0) 90%, rgba(13,21,38,.5) 97%, #0D1526 100%),
+          linear-gradient(180deg,
+            rgba(13,21,38,.94) 0%,
+            rgba(13,21,38,.88) 26%,
+            rgba(13,21,38,.68) 42%,
+            rgba(13,21,38,.24) 58%,
+            rgba(13,21,38,.06) 100%);
       }
       .hero-content { padding-top: .35rem; padding-bottom: .35rem; }
       .hero-copy { max-width: none; }
@@ -278,8 +293,9 @@
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .85rem;
@@ -288,13 +304,13 @@
       text-decoration: none;
       transition: background .2s, transform .15s;
     }
-    .btn-gold:hover { background: #fffdf7; transform: translateY(-2px); }
+    .btn-gold:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-2px); }
 
     .btn-outline-gold {
       display: inline-block;
       padding: .75rem 2rem;
       border-radius: 999px;
-      border: 1.5px solid var(--gold);
+      border: 1.5px solid #8A243B;
       color: var(--gold);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
@@ -304,7 +320,7 @@
       text-decoration: none;
       transition: background .2s, color .2s, transform .15s;
     }
-    .btn-outline-gold:hover { background: #f6ecdb; color: #1a100b; transform: translateY(-2px); }
+    .btn-outline-gold:hover { background: #F7F1E8; color: #5C1122; border-color: #F7F1E8; transform: translateY(-2px); }
 
     /* ── CARDS ── */
     .card {
@@ -327,7 +343,7 @@
     .gold-rule {
       width: 3rem;
       height: 2px;
-      background: var(--gold);
+      background: var(--wine-line);
       margin: 1rem auto 0;
     }
 
@@ -360,8 +376,9 @@
       font-weight: 700;
       letter-spacing: .15em;
       text-transform: uppercase;
-      background: var(--gold);
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       padding: .3rem .9rem;
       border-radius: 999px;
       margin-bottom: 1rem;
@@ -417,9 +434,9 @@
       text-decoration: none;
     }
     .blog-card:hover {
-      box-shadow: 0 12px 40px rgba(246,236,219,.1);
+      box-shadow: 0 12px 40px rgba(247,241,232,.1);
       transform: translateY(-3px);
-      border-color: rgba(246,236,219,.45);
+      border-color: rgba(247,241,232,.45);
     }
     .blog-card h3 { font-size: 1.1rem; color: var(--ink); line-height: 1.35; margin-bottom: .6rem; }
     .blog-card p { font-size: .9rem; color: var(--muted); line-height: 1.65; flex-grow: 1; margin-bottom: 1rem; }
@@ -446,7 +463,7 @@
 
     /* ── NEWSLETTER STRIP ── */
     .newsletter-strip {
-      background: linear-gradient(135deg, #2b2118, #241a12);
+      background: linear-gradient(135deg, #1C2947, #17223B);
       border: 1px solid var(--gold-border);
       border-radius: .75rem;
       padding: 3rem 2rem;
@@ -460,19 +477,20 @@
       padding: .7rem 1.1rem;
       border-radius: 999px;
       border: 1px solid var(--gold-border);
-      background: rgba(255,255,255,.05);
+      background: rgba(13,21,38,.55);
       color: var(--ink);
       font-size: .9rem;
       outline: none;
       transition: border-color .2s;
     }
     .newsletter-input::placeholder { color: var(--muted); }
-    .newsletter-input:focus { border-color: var(--gold); }
+    .newsletter-input:focus { border-color: rgba(247,241,232,.28); }
     .newsletter-btn {
       padding: .7rem 1.6rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-weight: 700;
       font-size: .85rem;
       letter-spacing: .06em;
@@ -482,7 +500,7 @@
       transition: background .2s, transform .15s;
       white-space: nowrap;
     }
-    .newsletter-btn:hover { background: #fffdf7; transform: translateY(-1px); }
+    .newsletter-btn:hover { background: #7B1B30; color: #F7F1E8; transform: translateY(-1px); }
 
     /* ── BOOK CARD HOVER OVERLAY ── */
     .book-cover-wrap {
@@ -505,7 +523,7 @@
     }
     .book-cover-wrap .gleam {
       position: absolute; inset: 0;
-      background: radial-gradient(180px 180px at var(--mx) var(--my), rgba(255,253,247,.35), transparent 60%);
+      background: radial-gradient(180px 180px at var(--mx) var(--my), rgba(247,241,232,.35), transparent 60%);
       opacity: var(--lift);
       transition: opacity .4s ease;
       mix-blend-mode: soft-light;
@@ -514,7 +532,7 @@
     .book-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(21,13,8,.8);
+      background: rgba(13,21,38,.8);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -527,8 +545,9 @@
       display: inline-block;
       padding: .6rem 1.4rem;
       border-radius: 999px;
-      background: #f6ecdb;
-      color: #1a100b;
+      background: #5C1122;
+      color: #F7F1E8;
+      box-shadow: inset 0 0 0 1px rgba(176,70,94,0.45);
       font-family: 'Libre Baskerville', serif;
       font-weight: 700;
       font-size: .75rem;
@@ -539,7 +558,7 @@
       transition: transform .35s ease, background .2s;
     }
     .book-teaser-item:hover .book-overlay-btn { transform: translateY(0); }
-    .book-overlay-btn:hover { background: #fffdf7; }
+    .book-overlay-btn:hover { background: #7B1B30; color: #F7F1E8; }
 
     /* ── SCROLL FADE-IN ── */
     .fade-in {
@@ -564,7 +583,7 @@
     .signup-offer .lede { margin-bottom: 1rem; line-height: 1.65; }
     .signup-privacy, .signup-ok, .signup-err { font-size: .85rem; margin-top: .85rem; }
     .signup-ok { color: var(--gold); font-weight: 600; }
-    .signup-err { color: #f0c2c2; font-weight: 600; }
+    .signup-err { color: #EBD9C4; font-weight: 600; }
     .newsletter-btn { min-height: 44px; }
     .newsletter-btn:disabled { opacity: .65; cursor: wait; }
     .romance-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: stretch; }
@@ -630,7 +649,7 @@
       text-align: center;
       color: var(--muted);
       font-size: .8rem;
-      background: #120b06;
+      background: #080D19;
     }
     .site-footer a { color: var(--gold); text-decoration: none; transition: color .2s; }
     .site-footer a:hover { color: var(--gold-lt); }
@@ -651,7 +670,8 @@
   <link rel="preload" as="image" href="/hero-cinematic-800.webp" media="(max-width: 767px)" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="/hero-cinematic-1000.webp" media="(min-width: 768px) and (max-width: 1199px)" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="/hero-cinematic-1600.webp" media="(min-width: 1200px)" type="image/webp" fetchpriority="high" />
-  </head>
+    <link rel="stylesheet" href="/assets/palette.css">
+</head>
 <body>
 
   <!-- ── NAV ── -->
@@ -795,15 +815,20 @@
           </div>
         </article>
         <article class="card romance-card">
+          <a class="cover-link" href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener" aria-label="Kindle edition of We Can't Be Friends">
           <picture>
             <source type="image/webp" srcset="we-cant-be-friends-2026-600.webp 600w, we-cant-be-friends-2026-900.webp 900w" sizes="(max-width: 800px) 70vw, 280px">
             <img src="we-cant-be-friends-2026-600.jpg" alt="We Can't Be Friends by Corey L. Johnson, book cover" width="600" height="900" loading="lazy" decoding="async" />
           </picture>
-          <p class="overline">Coming Soon · Chapter 1 Free</p>
+          </a>
+          <p class="overline">Slow-Burn Romance · R&amp;B Mixtape Series</p>
           <h3>We Can't Be Friends</h3>
           <p>Imani's family creamery is on the line. The best friend she hasn't talked to in ten years just moved in upstairs.</p>
+          <p class="format-availability">Available now on Amazon and Kindle+.</p>
           <div class="romance-actions">
-            <a href="/chapter-one/" class="btn-gold">Read Chapter 1 Free</a>
+            <a href="https://www.amazon.com/dp/B0HW2X29FX" target="_blank" rel="noopener" class="btn-gold">Kindle</a>
+            <a href="https://www.amazon.com/dp/B0HTKL143Z" target="_blank" rel="noopener" class="format-extra">Paperback</a>
+            <a href="/chapter-one/" class="format-extra">Chapter 1 Free</a>
           </div>
           <nav class="playlist-block" aria-label="We Can't Be Friends playlist">
             <p class="playlist-label">We Can't Be Friends playlist</p>
@@ -818,7 +843,7 @@
   </section>
 
   <!-- ── FAITH AND FAMILY ── -->
-  <section class="faith-row" style="padding: 4.5rem 0; background: #120b06;">
+  <section class="faith-row" style="padding: 4.5rem 0; background: #0A1120;">
     <div class="container mx-auto px-6">
       <div class="text-center" style="margin-bottom: 2.25rem;">
         <span class="overline">Faith &amp; Family</span>
@@ -907,7 +932,7 @@
   </section>
 
   <!-- ── ABOUT TEASER ── -->
-  <section class="about-block" style="padding: 5rem 0; background: #120b06;">
+  <section class="about-block" style="padding: 5rem 0; background: #0A1120;">
     <div class="container mx-auto px-6">
       <div class="about-teaser fade-in">
         <picture>
