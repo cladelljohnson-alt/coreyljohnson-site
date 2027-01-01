@@ -393,6 +393,22 @@
     }
     @media (max-width: 768px) { .book-teaser-grid { grid-template-columns: 1fr; } }
     @media (max-width: 1024px) and (min-width: 769px) { .book-teaser-grid { grid-template-columns: repeat(2, 1fr); } }
+    .book-teaser-grid.two-up {
+      grid-template-columns: repeat(2, minmax(0, 280px));
+      justify-content: center;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    @media (max-width: 768px) { .book-teaser-grid.two-up { grid-template-columns: 1fr; max-width: 280px; } }
+    .family-drama-spotlight { max-width: 860px; margin: 0 auto; }
+    .family-drama-spotlight h3 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.15; margin: 0 0 .75rem; }
+    .family-drama-spotlight p { color: var(--muted); font-size: 1rem; line-height: 1.75; margin-bottom: 1rem; }
+    .family-drama-spotlight .format-availability { color: var(--ink); margin-bottom: 1rem; }
+    .family-drama-spotlight .format-actions { justify-content: flex-start; }
+    @media (max-width: 768px) {
+      .family-drama-spotlight .format-actions { justify-content: center; }
+    }
 
     .book-teaser-item {
       --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 50%; --lift: 0;
@@ -630,7 +646,7 @@
       .romance-actions { justify-content: center; }
       .romance-card img { width: 180px; }
       .book-teaser-item img { width: 160px; max-width: 160px; margin-left: auto; margin-right: auto; }
-      .romance-block, .faith-row, .from-blog, .about-block { padding-top: 1.35rem !important; padding-bottom: 1.35rem !important; }
+      .romance-block, .faith-row, .family-drama-row, .from-blog, .about-block { padding-top: 1.35rem !important; padding-bottom: 1.35rem !important; }
       .from-blog .blog-card { padding: 1rem; }
       .teaser-line { font-size: .84rem; margin-bottom: .6rem; }
     }
@@ -850,7 +866,7 @@
         <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-top: .5rem;">The Rooted in Grace Series</h2>
         <div class="gold-rule"></div>
       </div>
-      <div class="book-teaser-grid" style="margin-bottom: 2.5rem;">
+      <div class="book-teaser-grid two-up" style="margin-bottom: 2.5rem;">
         <div class="book-teaser-item">
           <a class="cover-link" href="https://www.amazon.com/dp/B0C19LWJL7" target="_blank" rel="noopener" aria-label="Kindle edition of The Grass Is Always Greener">
           <picture>
@@ -882,24 +898,37 @@
             <a href="https://www.amazon.com/dp/B0H8QKXGZP" target="_blank" rel="noopener" class="btn-gold">Kindle</a>
           </div>
         </div>
-        <div class="book-teaser-item">
-          <a class="cover-link" href="https://a.co/d/0iRS62Hp" target="_blank" rel="noopener" aria-label="Kindle edition of Ain't No Going Back">
-          <picture>
-            <source type="image/webp" srcset="book4-600.webp 600w, book4-900.webp 900w" sizes="(max-width: 768px) 80vw, 320px">
-            <img src="book4-600.jpg" alt="Cover of Ain't No Going Back" width="600" height="900" loading="lazy" decoding="async" />
-          </picture>
-          </a>
-          <p class="overline">Standalone Novel</p>
-          <span>Ain't No Going Back</span>
-          <p class="teaser-line">A bold story about the courage it takes to walk away, move forward, and finally choose yourself, even when everything pulls you back.</p>
+      </div>
+      <div class="text-center">
+        <a href="books.html" class="link-gold">View All Books →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAMILY DRAMA ── -->
+  <section class="family-drama-row" id="family-drama" style="padding: 4.5rem 0; background: var(--page);">
+    <div class="container mx-auto px-6">
+      <div class="text-center" style="margin-bottom: 2.25rem;">
+        <span class="overline">Standalone Novel</span>
+        <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-top: .5rem;">Family Drama</h2>
+        <div class="gold-rule"></div>
+      </div>
+      <div class="book-spotlight family-drama-spotlight">
+        <a class="cover-link" href="https://a.co/d/0iRS62Hp" target="_blank" rel="noopener" aria-label="Kindle edition of Ain't No Going Back">
+        <picture>
+          <source type="image/webp" srcset="book4-600.webp 600w, book4-900.webp 900w" sizes="(max-width: 768px) 70vw, 280px">
+          <img src="book4-600.jpg" alt="Cover of Ain't No Going Back" width="600" height="900" loading="lazy" decoding="async" />
+        </picture>
+        </a>
+        <div>
+          <p class="overline" style="margin-bottom: .5rem;">Standalone Family Drama</p>
+          <h3>Ain't No Going Back</h3>
+          <p>Unemployed and hiding it from his wife, Frazier James learns that a will has named him father and guardian of a fourteen-year-old girl he never knew existed. To inherit her family's inn in coastal South Carolina, she and Frazier must live there for a year.</p>
           <p class="format-availability">Available now on Amazon and Kindle+.</p>
           <div class="format-actions">
             <a href="https://a.co/d/0iRS62Hp" target="_blank" rel="noopener" class="btn-gold">Kindle</a>
           </div>
         </div>
-      </div>
-      <div class="text-center">
-        <a href="books.html" class="link-gold">View All Books →</a>
       </div>
     </div>
   </section>
